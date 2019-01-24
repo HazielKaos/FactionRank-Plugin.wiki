@@ -36,7 +36,7 @@ Fonctionnalités :
 
 **API **:
 
-https://monsite.com/frank-web/api.php?&top= **<nombre de factionMax>**?&order=**<asc/desc>**?&display=**<full/name>**
+https://monsite.com/frank-web/api.php?&top= **< nombre de factionMax >**?&order=**< asc/desc >**?&display=**< full/name >**
 
 top = Nombre de faction a afficher dans le json **doit etre un entier**
 order = sens du fichier json asc du mieux classé au moins bien classé, desc l'inverse
