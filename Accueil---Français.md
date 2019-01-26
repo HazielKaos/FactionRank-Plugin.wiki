@@ -6,8 +6,8 @@ Faction-Rank est un plugin de classement faction compatible avec Faction, Factio
 
 Stockage des informations:
   
-- **YML** 
-- **SQL** 
+- **SQLite** (stockage interne)
+- **MySQL** (stockage externe)
 
 Commandes :
 
